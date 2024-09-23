@@ -3,7 +3,7 @@
 ## Projeto
 - 🏡 [Home](#)
 - 📚 [Definição de projeto](#)
-- 🤝 [Equipe](#)
+- 🤝 [Autores](#)
 
 ## Entregas
 ### CC7532 - Tópicos Avançados de Engenharia de Software
