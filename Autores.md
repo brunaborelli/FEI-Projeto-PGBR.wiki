@@ -1,0 +1,8 @@
+<!-- AAUTORES -->
+## Autores 👨‍💻
+
+| <img src="https://avatars.githubusercontent.com/u/92953738?v=4" alt="Guilherme" width="150"/> | <img src="https://avatars.githubusercontent.com/u/84082419?v=4" alt="Bruna" width="150"/> | <img src="https://avatars.githubusercontent.com/u/90464584?v=4" alt="Rodrigo" width="150"/> | <img src="https://avatars.githubusercontent.com/u/82421813?v=4" alt="Pedro" width="150"/> |
+|:--------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------:|
+| [Guilherme Quirino dos Santos](https://github.com/GuilhermeQuirinoS)                         | [Bruna Borelli Mignella Fidalgo](https://github.com/brunaborelli)                         | [Rodrigo Moreira Doraciotto](https://github.com/rodoraciotto)                              | [Pedro Lucas Vieira Adorno](https://github.com/Pedro-254)                                |
+| R.A: 22.221.067-6                                                                            | R.A: 22.121.119-6                                                                          | R.A: 2.221.022-1                                                                           | R.A: 2.221.017-1                                                                         |
+***
