@@ -30,13 +30,6 @@ O PGBR utiliza uma abordagem ágil para o desenvolvimento de software, estrutura
 - **Execução:** Gestão das atividades através de quadros Kanban e revisões contínuas de progresso.
 - **Riscos:** Identificação e mitigação dos principais riscos, com planos de contingência para assegurar a continuidade do projeto.
 
-## **Seções Detalhadas**
-- **[Requisitos Funcionais e Não Funcionais](link_para_requisitos):** Detalhamento completo dos requisitos do sistema.
-- **[Histórias de Usuário](link_para_historias_de_usuario):** Descrição das histórias de usuário e seus critérios de aceite.
-- **[Sprint Atual](link_para_sprint_atual):** Acompanhe o andamento da sprint em execução.
-- **[Controle de Versões](link_para_versoes):** Histórico de revisões e versões do projeto.
-- **[Documentação Técnica](link_para_documentacao_tecnica):** Especificações técnicas e arquitetura do sistema.
-
 ## **Como Contribuir**
 Todos os membros da equipe são incentivados a contribuir para o wiki, mantendo-o atualizado e relevante. Para contribuir:
 1. **Crie ou edite páginas** utilizando o modelo estabelecido.
