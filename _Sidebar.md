@@ -3,7 +3,7 @@
 ## Projeto
 - 🏡 [Home](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki)
 - 📚 [Definição de projeto](#)
-- 🤝 [Autores](#)
+- 🤝 [Autores](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Autores)
 
 ## Entregas
 ### CC7532 - Tópicos Avançados de Engenharia de Software
