@@ -1,5 +1,9 @@
 # **PGBR - Plataforma de Gestão Brasileira**
 
+<p align="center">
+  <img alt="Logo" align="center" src ="https://github.com/brunaborelli/FEI-Projeto-PGBR/blob/main/images/logo/logo2.png" width="750" height="600"></img>
+<p>
+
 Bem-vindo ao wiki do projeto PGBR! Este espaço foi criado para centralizar todas as informações relevantes sobre o desenvolvimento e gestão do nosso software de gestão de projetos. Aqui você encontrará detalhes sobre o escopo, planejamento, execução, e documentação do projeto.
 
 ## **Visão Geral**
