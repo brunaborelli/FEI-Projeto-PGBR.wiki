@@ -1,7 +1,7 @@
 # PGBR
 
 ## Projeto
-- 🏡 [Home](#)
+- 🏡 [Home](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki)
 - 📚 [Definição de projeto](#)
 - 🤝 [Autores](#)
 
