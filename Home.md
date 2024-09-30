@@ -11,10 +11,10 @@ O PGBR é uma plataforma inovadora de gestão de projetos, desenvolvida para ofe
 
 ## **Equipe**
 Conheça os principais membros responsáveis pelo sucesso do PGBR:
-- **Bruna Borelli** - Gerente de Projetos
-- **Guilherme Quirino** - Arquiteto de Software
-- **Pedro Lucas Adorno** - Desenvolvedor Full Stack
-- **Rodrigo Doraciotto** - Analista de Testes
+- **Bruna Borelli**
+- **Guilherme Quirino** 
+- **Pedro Lucas Adorno** 
+- **Rodrigo Doraciotto** 
 
 ## **Metodologia**
 O PGBR utiliza uma abordagem ágil para o desenvolvimento de software, estruturada em sprints para garantir entregas rápidas e de qualidade. Nossas práticas incluem:
