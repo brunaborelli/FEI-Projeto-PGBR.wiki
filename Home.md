@@ -23,12 +23,6 @@ O PGBR utiliza uma abordagem ágil para o desenvolvimento de software, estrutura
 - **Execução:** Gestão das atividades através de quadros Kanban e revisões contínuas de progresso.
 - **Riscos:** Identificação e mitigação dos principais riscos, com planos de contingência para assegurar a continuidade do projeto.
 
-## **Como Contribuir**
-Todos os membros da equipe são incentivados a contribuir para o wiki, mantendo-o atualizado e relevante. Para contribuir:
-1. **Crie ou edite páginas** utilizando o modelo estabelecido.
-2. **Revise as informações** para garantir a precisão e a consistência.
-3. **Submeta suas mudanças** para revisão pelos líderes do projeto.
-
 ## **Contato**
 Para dúvidas, sugestões ou problemas, entre em contato com a equipe de gestão do PGBR pelo e-mail: [contato@pgbr.com](mailto:contato@pgbr.com).
 
