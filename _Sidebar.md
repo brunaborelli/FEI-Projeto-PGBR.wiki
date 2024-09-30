@@ -15,7 +15,7 @@
 
 ### CC7540 - Gestão de Projetos de Software
 - 🖼️ [Modelo Canva](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Canva)
-- 📋 [Plano de Gestão de Configuração)](#)
+- 📋 [Plano de Gestão de Configuração)](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Plano-de-Gestão-de-Configuração-de-Software-GCS)
 - 🧠 [Escopo/Backlog](#)
 - ⏳ [Estimativas](#)
 - 💲 [Cronograma Orçamento e Quadro Kanban](#)
