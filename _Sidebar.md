@@ -18,5 +18,5 @@
 - 🧠 [Escopo do Projeto]()
 - ⏳ [Estimativas de Complexidade, Esforço e Custo](#)
 - ⚠ [Identificar e Analisar Riscos](#)
-- 💲 [Orçamento e Quadro Kanban](#)
+- 💲 [Orçamento e Quadro Kanban](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Cronograma-Orçamento-e-Quadro-Kanban)
 
