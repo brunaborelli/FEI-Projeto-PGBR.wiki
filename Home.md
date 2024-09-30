@@ -9,13 +9,6 @@ Bem-vindo ao wiki do projeto PGBR! Este espaço foi criado para centralizar toda
 ## **Visão Geral**
 O PGBR é uma plataforma inovadora de gestão de projetos, desenvolvida para oferecer aos gestores e equipes ferramentas avançadas para planejamento, acompanhamento, e execução de projetos de maneira eficiente e organizada. Nosso objetivo é fornecer uma solução que atenda às necessidades específicas de gestão no contexto brasileiro, assegurando conformidade com as melhores práticas do mercado e legislação vigente.
 
-## **Documentos Principais**
-- [Plano de Projeto](link_para_plano_de_projeto)
-- [Backlog do Produto](link_para_backlog)
-- [Cronograma de Projeto](link_para_cronograma)
-- [Quadro Kanban](link_para_kanban)
-- [Riscos do Projeto](link_para_riscos)
-
 ## **Equipe**
 Conheça os principais membros responsáveis pelo sucesso do PGBR:
 - **Bruna Borelli** - Gerente de Projetos
