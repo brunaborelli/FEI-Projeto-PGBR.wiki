@@ -15,7 +15,7 @@
 
 ### CC7540 - Gestão de Projetos de Software
 - 🖼️ [Modelo Canva](#)
-- 📋 [Itens de Configuração (IC's)](#)
+- 📋 [Plano de Gestão de Configuração)](#)
 - 🧠 [Escopo/Backlog](#)
 - ⏳ [Estimativas](#)
 - 💲 [Cronograma Orçamento e Quadro Kanban](#)
