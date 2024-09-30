@@ -7,7 +7,7 @@
 
 ## Entregas
 ### CC7532 - Tópicos Avançados de Engenharia de Software
-- ✏️ [Fase de Modelagem AsIs/ToBe](#)
+- ✏️ [Fase de Modelagem AsIs/ToBe](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Fase-de-Modelagem-As-Is-To-Be)
 - ⚙️ [Requisitos não Funcionais](#)
 - 🔍 [Fase de Análise](#)
 - 🖌️ [Fase de Design](#)
