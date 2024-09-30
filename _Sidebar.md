@@ -8,7 +8,7 @@
 ## Entregas
 ### CC7532 - Tópicos Avançados de Engenharia de Software
 - 🔍 [Definição de Projeto e Pesquisa de Reuso](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Definição-de-Projeto-e-Pesquisa-de-Reuso)
-- 🖌️ [Plano de Gestão de Configuração de Software GCS]()
+- 🖌️ [Plano de Gestão de Configuração de Software GCS](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Plano-de-Gestão-de-Configuração-de-Software-GCS)
 - ✏️ [Fase de Modelagem AsIs/ToBe](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Fase-de-Modelagem-As-Is-To-Be)
 - ⚙️ [Requisitos não Funcionais](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Requisitos-Não-Funcionais)
 - 🗺️ [Fase de Gerenciamento](#)
