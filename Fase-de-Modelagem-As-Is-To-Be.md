@@ -26,6 +26,7 @@
 ### Atualizar Projeto
 ![Atualizar Projeto](https://github.com/brunaborelli/FEI-Projeto-PGBR/blob/main/images/logo/(To%20Be)%20-%20Atualizar_Projeto.png)
 
+## Detalhamento das Tarefas
 
 ### Tabela: Acessar a plataforma
 | **Nome da Tarefa**                    | Acessar a plataforma                     |
