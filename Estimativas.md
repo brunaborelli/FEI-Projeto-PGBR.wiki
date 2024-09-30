@@ -1,1 +1,0 @@
-descrição e imagens
