@@ -1,1 +1,0 @@
-Imagens IC's HERE
