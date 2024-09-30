@@ -14,7 +14,7 @@
 - ⚙️ [Requisitos não Funcionais](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Requisitos-Não-Funcionais)
 
 ### CC7540 - Gestão de Projetos de Software
-- 🖼️ [Modelo Canva](#)
+- 🖼️ [Modelo Canva](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Canva)
 - 📋 [Plano de Gestão de Configuração)](#)
 - 🧠 [Escopo/Backlog](#)
 - ⏳ [Estimativas](#)
