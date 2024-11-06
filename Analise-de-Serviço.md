@@ -198,28 +198,28 @@ Consolidação das operações dos processos To Be e casos de uso:
 | Serviço de Projeto          | Salvar alterações no banco de dados | Operação realizada por um serviço                  |
 | Serviço de Projeto          | Validar as informações              | Operação realizada parcialmente por um serviço     |
 | Serviço de Projeto          | Validar as alterações               | Operação realizada parcialmente por um serviço
-|Serviço de Projeto | Exibir mensagem de sucesso da   atividade | b) Operação realizada   parcialmente por um serviço
-|Serviço de Projeto | Exibir confirmação de sucesso | b) Operação realizada   parcialmente por um serviço
-|Serviço de Tarefas | Listar Configurações | a) Operação realizada por um   serviço
-|Serviço de Tarefas | Salvar Configuração do Projeto | a) Operação realizada por um   serviço
-|Serviço de Tarefas | Salvar Tarefa | a) Operação realizada por um   serviço
-|Serviço de Gerar Relatório | Gerar Relatório | a) Operação realizada por um   serviço
-|Serviço de Gerar Relatório | Disponibilizar Relatório para   Download | a) Operação realizada por um serviço
-|Serviço de Equipe | Exibir usuários encontrados na   busca | a) Operação realizada por um   serviço
-|Serviço de Equipe | Validar informações de usuários | b) Operação realizada   parcialmente por um serviço
-|Serviço de Projeto | Enviar Mensagem de Sucesso | b) Operação realizada   parcialmente por um serviço
-|Serviço de Projeto | Exibir Mensagem de Erro | b) Operação realizada   parcialmente por um serviço
-|Serviço de Projeto              | Exibir mensagem de sucesso da atividade | b) Operação realizada parcialmente por um serviço |
-|Serviço de Projeto              | Exibir confirmação de sucesso        | b) Operação realizada parcialmente por um serviço |
-|Serviço de Tarefas              | Listar Configurações                 | a) Operação realizada por um serviço              |
-|Serviço de Tarefas              | Salvar Configuração do Projeto       | a) Operação realizada por um serviço              |
-|Serviço de Tarefas              | Salvar Tarefa                        | a) Operação realizada por um serviço              |
-|Serviço de Gerar Relatório      | Gerar Relatório                      | a) Operação realizada por um serviço              |
-|Serviço de Gerar Relatório      | Disponibilizar Relatório para Download | a) Operação realizada por um serviço              |
-|Serviço de Equipe               | Exibir usuários encontrados na busca | a) Operação realizada por um serviço              |
-|Serviço de Equipe               | Validar informações de usuários      | b) Operação realizada parcialmente por um serviço |
-|Serviço de Projeto              | Enviar Mensagem de Sucesso           | b) Operação realizada parcialmente por um serviço |
-|Serviço de Projeto              | Exibir Mensagem de Erro             | b) Operação realizada parcialmente por um serviço |
+|Serviço de Projeto | Exibir mensagem de sucesso da   atividade | Operação realizada   parcialmente por um serviço
+|Serviço de Projeto | Exibir confirmação de sucesso | Operação realizada   parcialmente por um serviço
+|Serviço de Tarefas | Listar Configurações | Operação realizada por um   serviço
+|Serviço de Tarefas | Salvar Configuração do Projeto |  Operação realizada por um   serviço
+|Serviço de Tarefas | Salvar Tarefa |  Operação realizada por um   serviço
+|Serviço de Gerar Relatório | Gerar Relatório | Operação realizada por um   serviço
+|Serviço de Gerar Relatório | Disponibilizar Relatório para   Download |  Operação realizada por um serviço
+|Serviço de Equipe | Exibir usuários encontrados na   busca |  Operação realizada por um   serviço
+|Serviço de Equipe | Validar informações de usuários | Operação realizada   parcialmente por um serviço
+|Serviço de Projeto | Enviar Mensagem de Sucesso |  Operação realizada   parcialmente por um serviço
+|Serviço de Projeto | Exibir Mensagem de Erro | Operação realizada   parcialmente por um serviço
+|Serviço de Projeto              | Exibir mensagem de sucesso da atividade |  Operação realizada parcialmente por um serviço |
+|Serviço de Projeto              | Exibir confirmação de sucesso        |  Operação realizada parcialmente por um serviço |
+|Serviço de Tarefas              | Listar Configurações                 |  Operação realizada por um serviço              |
+|Serviço de Tarefas              | Salvar Configuração do Projeto       |  Operação realizada por um serviço              |
+|Serviço de Tarefas              | Salvar Tarefa                        |  Operação realizada por um serviço              |
+|Serviço de Gerar Relatório      | Gerar Relatório                      |  Operação realizada por um serviço              |
+|Serviço de Gerar Relatório      | Disponibilizar Relatório para Download |  Operação realizada por um serviço              |
+|Serviço de Equipe               | Exibir usuários encontrados na busca |  Operação realizada por um serviço              |
+|Serviço de Equipe               | Validar informações de usuários      |  Operação realizada parcialmente por um serviço |
+|Serviço de Projeto              | Enviar Mensagem de Sucesso           |  Operação realizada parcialmente por um serviço |
+|Serviço de Projeto              | Exibir Mensagem de Erro             |  Operação realizada parcialmente por um serviço |
 
 
 
