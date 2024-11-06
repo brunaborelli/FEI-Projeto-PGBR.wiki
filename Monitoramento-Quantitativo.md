@@ -7,6 +7,8 @@
 - **Variáveis a serem determinadas:** VP, CA, VA, VC, VCRO, IPC, IPCRO, Indicador de futuro de prazo e custo.
 - **Análise:** Responder por extenso a análise de cada variável do AVA.
 
+![Cronograma Orçamento](https://github.com/brunaborelli/FEI-Projeto-PGBR/blob/main/images/logo/Orcamento.png)
+
 ### Fase de Análise
 - **Duração:** 14 dias
 - **Recursos:** 1
