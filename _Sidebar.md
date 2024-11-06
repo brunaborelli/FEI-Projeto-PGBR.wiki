@@ -18,4 +18,4 @@
 - ⏳ [Estimativas de Complexidade, Esforço e Custo](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Estimativas-de-Complexidade,-Esforço-e-Custo)
 - ⚠ [Identificar e Analisar Riscos](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Identificar-e-Analisar-Riscos)
 - 💲 [Orçamento e Quadro Kanban](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Cronograma-Orçamento-e-Quadro-Kanban)
-
+= [Monitoramento Quantitativo]https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Monitoramento-Quantitativo)
