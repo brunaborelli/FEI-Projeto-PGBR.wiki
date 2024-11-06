@@ -1,0 +1,250 @@
+# CENTRO UNIVERSITÁRIO FEI
+
+Avenida Humberto de Alencar Castelo Branco, 3972, CEP: 09850-901 São Bernardo do Campo  
+Telefone: (011) 4353-2900 | Fax (011) 4109-5994  
+
+## Curso de Ciências da Computação
+
+---
+
+# PGBR - Análise de Serviços
+
+### Autores
+- Pedro Lucas Adorno
+- Rodrigo Doraciotto
+- Bruna Borelli
+- Guilherme Quirino  
+
+**Data de emissão:**  
+
+**Revisor:** Gabriela Barbarán  
+**Data de revisão:** 16/10/2024  
+
+---
+
+### FOLHA DE CONTROLE DE REVISÕES
+
+| Número da Versão | Data de Emissão | Registro de Modificações |
+|------------------|-----------------|--------------------------|
+| 1.0              | 04/10/2024      | Identificação das operações candidatas dos processos To Be e casos de uso. Análise e identificação dos serviços candidatos. |
+| 2.0              | 11/04/2024      | Distribuição dos serviços identificados nas camadas de serviços: tarefa, entidade e utilitários. Análise de gaps dos serviços candidatos. |
+
+---
+
+## Índice
+1. [Objetivo do Documento](#objetivo-do-documento)
+2. [Definição de Serviços Candidatos](#definição-de-serviços-candidatos)
+   - 2.1 Identificação de Operações Candidatas: Processo To Be
+   - 2.2 Identificação de Operações Candidatas: Casos de Uso
+   - 2.3 Operações Candidatas do Projeto
+   - 2.4 Serviços Candidatos Identificados
+   - 2.5 Camada de Serviços
+   - 2.6 Análise de Gaps
+
+---
+
+## 1. Objetivo do Documento
+
+Este documento tem como objetivo identificar e descrever os serviços candidatos para o sistema PGBR, com base nas operações detalhadas no processo To Be e nos casos de uso do projeto. O documento também organiza as operações em camadas de serviços e analisa possíveis cenários de reuso.
+
+---
+
+## 2. Definição de Serviços Candidatos
+
+### 2.1 Identificação de Operações Candidatas: Processo To Be
+
+#### Processo Login/Cadastro
+- Solicitar Dados de Login
+- Solicitar Dados de Cadastro
+- Validar Dados
+- Enviar E-Mail de Verificação
+- Finalizar Cadastro do Usuário
+
+#### Processo Atribuir Funcionários
+- Buscar Funcionário na Base de Dados
+- Exibir Funcionários
+- Registrar Funcionário na Equipe
+
+#### Organizar Tarefa
+- Visualização de Projeto
+- Listar Configurações
+- Salvar Configuração do Projeto
+
+#### Solicitar Geração de Relatórios
+- Gerar Relatório
+- Disponibilizar Relatório para Download
+
+#### Consultar Projeto
+- Buscar Projeto
+
+#### Criar Projeto
+- Disponibilizar Formulário
+- Salvar Projeto
+
+#### Atualizar Projeto
+- Buscar Projeto
+- Exibir Projeto
+- Atualizar Projeto
+
+### 2.2 Identificação de Operações Candidatas: Casos de Uso
+
+#### Criar Projeto
+- **Fluxo Principal:**
+  - Exibir formulário de Informações
+  - Validar as informações
+  - Criar Projeto
+  - Enviar mensagem de Sucesso
+- **Fluxo Alternativo:**
+  - Exibir Mensagem de Erro
+
+#### Atualizar Projeto
+- **Fluxo Principal:**
+  - Exibir informações do Projeto
+  - Validar as alterações
+  - Salvar alterações no banco de dados
+  - Enviar mensagem de Sucesso
+- **Fluxo Alternativo:**
+  - Exibir mensagem de Erro
+  - Solicitar correções
+
+#### Consultar Projeto
+- **Fluxo Principal:**
+  - Exibir Informações do Projeto
+  - Exibir Projeto
+- **Fluxo Alternativo:**
+  - Exibir Mensagem de Erro
+
+#### Atribuir Equipe
+- **Fluxo Principal:**
+  - Exibir Informações do Projeto
+  - Exibir usuários encontrados na busca
+  - Validar informações de usuários
+  - Atribuir membros à equipe
+  - Exibir confirmação de sucesso
+- **Fluxo Alternativo:**
+  - Exibir Mensagem de Erro
+
+#### Organizar Tarefas
+- **Fluxo Principal e Alternativo:**
+  - Salvar Tarefa
+  - Enviar Mensagem de Sucesso
+- **Fluxo Alternativo:**
+  - Solicitar Tipo de Projeto
+
+#### Login/Cadastro
+- **Fluxo Principal:**
+  - Validar Credenciais
+- **Fluxo Alternativo:**
+  - Exibir Mensagem de Erro
+
+### 2.3 Operações Candidatas do Projeto
+
+Consolidação das operações dos processos To Be e casos de uso:
+
+- Solicitar Dados de Login
+- Solicitar Dados de Cadastro
+- Validar Credenciais
+- Validar Dados
+- Enviar E-Mail de Verificação
+- Finalizar Cadastro do Usuário
+- Buscar Funcionário na Base de Dados
+- Exibir Funcionários
+- Registrar Funcionário na Equipe
+- Atribuir membros à equipe
+- Criar Projeto
+- Solicitar Tipo de Projeto
+- Buscar Projeto
+- Exibir Projeto
+- Atualizar Projeto
+- Exibir informações do Projeto
+- Salvar Projeto
+- Validar as informações
+- Validar as alterações
+- Solicitar correções
+- Exibir mensagem de sucesso
+- Exibir confirmação de sucesso
+- Listar Configurações
+- Salvar Configuração do Projeto
+- Gerar Relatório
+- Disponibilizar Relatório para Download
+- Disponibilizar Formulário
+- Exibir usuários encontrados na busca
+- Salvar Tarefa
+- Enviar Mensagem de Sucesso
+- Exibir Mensagem de Erro
+
+### 2.4 Serviços Candidatos Identificados
+
+#### Serviços de Autenticação (Utilitário)
+- SolicitarDadosLogin()
+- SolicitarDadosCadastro()
+- ValidarCredenciais()
+- ValidarDados()
+- EnviarEmailVerificação()
+- FinalizarCadastroUsuário()
+
+#### Serviços de Projetos (Entidade)
+- CriarProjeto()
+- BuscarProjeto()
+- ExibirProjeto()
+- VisualizaçãoProjeto()
+- AtualizarProjeto()
+- SalvarProjeto()
+
+#### Serviços de Equipes (Entidade)
+- AtribuirMembrosEquipe()
+- ExibirUsuáriosBusca()
+- ValidarDados()
+
+#### Serviço de Tarefas (Entidade)
+- ListarConfigurações()
+- SalvarConfiguracaoProjeto()
+- SalvarTarefa()
+
+#### Serviço de Gerar Relatórios (Tarefa)
+- GerarRelatório()
+- DisponibilizarDownload()
+
+#### Serviço de Gerenciar Projeto (Tarefa)
+- ObterTipoProjeto()
+- ValidarAlterações()
+- SolicitarCorreções()
+- ExibirMensagemSucessoAtividade()
+- ExibirConfirmaçãoSucesso()
+- EnviarMensagemSucesso()
+- ExibirMensagemErro()
+
+#### Serviços de Funcionário (Entidade)
+- BuscarFuncionário()
+- ExibirFuncionários()
+- RegistrarFuncionárioEquipe()
+
+### 2.5 Camada de Serviços
+
+(Insira a imagem da estrutura de camadas de serviços aqui)
+
+### 2.6 Análise de Gaps
+
+| Serviço Candidato           | Operação Candidata                  | Cenário de Reuso                                    |
+|-----------------------------|-------------------------------------|----------------------------------------------------|
+| Serviço de Autenticação     | Solicitar Dados de Login            | Operação realizada por um serviço                  |
+| Serviço de Autenticação     | Solicitar Dados de Cadastro         | Operação realizada por um serviço                  |
+| Serviço de Autenticação     | Validar Credenciais                 | Operação realizada por um serviço                  |
+| Serviço de Autenticação     | Validar Dados                       | Operação realizada parcialmente por um serviço     |
+| Serviço de Autenticação     | Enviar E-Mail de Verificação        | Operação realizada por um serviço                  |
+| Serviço de Autenticação     | Finalizar Cadastro do Usuário       | Operação realizada por um serviço                  |
+| Serviço de Funcionário      | Buscar Funcionário na Base de Dados | Operação realizada por um serviço                  |
+| Serviço de Funcionário      | Exibir Funcionários                 | Operação realizada por um serviço                  |
+| Serviço de Equipe           | Registrar Funcionário na Equipe     | Operação realizada parcialmente por um serviço     |
+| Serviço de Equipe           | Atribuir membros à equipe          | Operação realizada parcialmente por um serviço     |
+| Serviço de Projeto          | Criar Projeto                       | Operação realizada por um serviço                  |
+| Serviço de Projeto          | Solicitar Tipo de Projeto           | Operação realizada parcialmente por um serviço     |
+| Serviço de Projeto          | Buscar Projeto                      | Operação realizada por um serviço                  |
+| Serviço de Projeto          | Exibir Projeto                      | Operação realizada por um serviço                  |
+| Serviço de Projeto          | Visualização de Projeto             | Operação realizada por um serviço                  |
+| Serviço de Projeto          | Atualizar Projeto                   | Operação realizada por um serviço                  |
+| Serviço de Projeto          | Exibir informações do Projeto       | Operação realizada por um serviço                  |
+| Serviço de Projeto          | Salvar Projeto                      | Operação realizada por um serviço                  |
+| Serviço de Projeto          | Salvar alterações no banco de dados | Operação realizada por um serviço                  |
+| Serviço de Projeto          | Validar as informações              | Operação realizada parcialmente por um serviço     |
+| Serviço de Projeto          | Validar as alterações               | Operação
