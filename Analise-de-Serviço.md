@@ -247,4 +247,4 @@ Consolidação das operações dos processos To Be e casos de uso:
 | Serviço de Projeto          | Salvar Projeto                      | Operação realizada por um serviço                  |
 | Serviço de Projeto          | Salvar alterações no banco de dados | Operação realizada por um serviço                  |
 | Serviço de Projeto          | Validar as informações              | Operação realizada parcialmente por um serviço     |
-| Serviço de Projeto          | Validar as alterações               | Operação
+| Serviço de Projeto          | Validar as alterações               | Operação realizada parcialmente por um serviço
