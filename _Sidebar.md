@@ -8,7 +8,6 @@
 ## Entregas
 ### CC7532 - Tópicos Avançados de Engenharia de Software
 - 🔍 [Definição de Projeto e Pesquisa de Reuso](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Definição-de-Projeto-e-Pesquisa-de-Reuso)
-- 🗺️ [Requisitos de Domínio LPS](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Requisitos-de-Domínio-LPS)
 - ✏️ [Fase de Modelagem AsIs/ToBe](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Fase-de-Modelagem-As-Is-To-Be)
 - ⚙️ [Requisitos não Funcionais](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Requisitos-Não-Funcionais)
 
