@@ -10,6 +10,7 @@
 - 🔍 [Definição de Projeto e Pesquisa de Reuso](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Definição-de-Projeto-e-Pesquisa-de-Reuso)
 - ✏️ [Fase de Modelagem AsIs/ToBe](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Fase-de-Modelagem-As-Is-To-Be)
 - ⚙️ [Requisitos não Funcionais](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Requisitos-Não-Funcionais)
+- 📄 [Analise de Serviço](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Analise-de-Serviço)
 
 ### CC7540 - Gestão de Projetos de Software
 - 🖼️ [Modelo Canva](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Canva)
