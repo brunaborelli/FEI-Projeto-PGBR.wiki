@@ -171,7 +171,7 @@ Consolidação das operações dos processos To Be e casos de uso:
 
 ### 2.5 Camada de Serviços
 
-(Insira a imagem da estrutura de camadas de serviços aqui)
+![Fase de Analise](https://github.com/brunaborelli/FEI-Projeto-PGBR/blob/main/images/logo/FaseDeAnalise.png)
 
 ### 2.6 Análise de Gaps
 
