@@ -9,8 +9,8 @@
 - 🖼️ [Modelo Canvas](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Canva)
 - 🔍 [Definição de Projeto e Pesquisa de Reuso](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Definição-de-Projeto-e-Pesquisa-de-Reuso)
 ## Planejamento
-- ⏳ [Estimativas de Complexidade, Esforço e Custo](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Estimativas-de-Complexidade,-Esforço-e-Custo)
 - 🧠 [Escopo do Projeto](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Escopo-do-Projeto)
+- ⏳ [Estimativas de Complexidade, Esforço e Custo](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Estimativas-de-Complexidade,-Esforço-e-Custo)
 - ⚠ [Identificar e Analisar Riscos](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Identificar-e-Analisar-Riscos)
 - ⚙️ [Requisitos não Funcionais](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Requisitos-Não-Funcionais)
 - 💲 [Orçamento e Quadro Kanban](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Cronograma-Orçamento-e-Quadro-Kanban)
