@@ -5,6 +5,30 @@
 - 📚 [Definição de projeto](#)
 - 🤝 [Autores](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Autores)
 
+## Iniciação
+- 🖼️ [Modelo Canvas](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Canva)
+## Planejamento
+- ⏳ [Estimativas de Complexidade, Esforço e Custo](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Estimativas-de-Complexidade,-Esforço-e-Custo)
+- 🧠 [Escopo do Projeto](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Escopo-do-Projeto)
+- ⚠ [Identificar e Analisar Riscos](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Identificar-e-Analisar-Riscos)
+- 💲 [Orçamento e Quadro Kanban](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Cronograma-Orçamento-e-Quadro-Kanban)
+- [????]()
+## Execução
+- ✏️ [Fase de Modelagem AsIs/ToBe](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Fase-de-Modelagem-As-Is-To-Be)
+- 📄 [Analise de Serviço](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Analise-de-Serviço)
+- [Fase de Analise]()
+- [Fase de Design]()
+- [Fase de Construção e Gerenciamento]()
+## Monitoramento
+- 💲 [Monitoramento Quantitativo](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Monitoramento-Quantitativo)
+## Plano de Suporte
+- 🖌️ [Plano de Gestão de Configuração de Software GCS](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Plano-de-Gestão-de-Configuração-de-Software-GCS)
+- 📫 [Plano de Garantia de Qualidade](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Plano-de-Garantia-de-Qualidade)
+
+
+
+
+
 ## Entregas
 ### CC7532 - Tópicos Avançados de Engenharia de Software
 - 🔍 [Definição de Projeto e Pesquisa de Reuso](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Definição-de-Projeto-e-Pesquisa-de-Reuso)
