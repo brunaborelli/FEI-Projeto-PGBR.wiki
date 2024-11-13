@@ -28,7 +28,7 @@
 - 📫 [Plano de Garantia de Qualidade](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Plano-de-Garantia-de-Qualidade)
 
 
-
+***
 
 
 ## Entregas
