@@ -1,4 +1,4 @@
-## Especificar os Esquemas de Mensagens dos Serviços
+## Especificação dos Esquemas de Mensagens dos Serviços
 ![](https://github.com/brunaborelli/FEI-Projeto-PGBR/blob/main/images/DesignServiços/EsquemaAutenticacao.png)
 ![](https://github.com/brunaborelli/FEI-Projeto-PGBR/blob/main/images/DesignServiços/EsquemaEquipe.png)
 ![](https://github.com/brunaborelli/FEI-Projeto-PGBR/blob/main/images/DesignServiços/EsquemaFuncionario.png)
@@ -8,7 +8,7 @@
 ![](https://github.com/brunaborelli/FEI-Projeto-PGBR/blob/main/images/DesignServiços/EsquemaProjeto.png)
 ![](https://github.com/brunaborelli/FEI-Projeto-PGBR/blob/main/images/DesignServiços/EsquemaTarefas.png)
 
-## Especificar Interfaces de Serviço
+## Especificação das Interfaces de Serviço
 ![](https://github.com/brunaborelli/FEI-Projeto-PGBR/blob/main/images/DesignServiços/InterfaceAutenticacao.png)
 ![](https://github.com/brunaborelli/FEI-Projeto-PGBR/blob/main/images/DesignServiços/InterfaceEquipe.png)
 ![](https://github.com/brunaborelli/FEI-Projeto-PGBR/blob/main/images/DesignServiços/InterfaceFuncionario.png)
@@ -18,7 +18,7 @@
 ![](https://github.com/brunaborelli/FEI-Projeto-PGBR/blob/main/images/DesignServiços/InterfaceRelatorios.png)
 ![](https://github.com/brunaborelli/FEI-Projeto-PGBR/blob/main/images/DesignServiços/InterfaceTarefas.png)
 
-## Especificar Políticas e SLA’s das Operações dos Serviços
+## Especificação de Políticas e SLA’s das Operações dos Serviços
 ## Serviços de Autenticação
 
 **Política:**
