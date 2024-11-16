@@ -17,8 +17,8 @@
 ## Execução
 - ✏️ [Fase de Modelagem AsIs/ToBe](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Fase-de-Modelagem-As-Is-To-Be)
 - 📄 [Analise de Serviço](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Analise-de-Serviço)
-- [Fase de Design](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Design-De-Serviços)
-- [Fase de Construção e Gerenciamento]()
+- 📄[Fase de Design](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Design-De-Serviços)
+- 📄[Fase de Construção e Gerenciamento]()
 ## Monitoramento
 - 💲 [Monitoramento Quantitativo](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Monitoramento-Quantitativo)
 ## Plano de Suporte
@@ -35,7 +35,8 @@
 - ✏️ [Fase de Modelagem AsIs/ToBe](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Fase-de-Modelagem-As-Is-To-Be)
 - ⚙️ [Requisitos não Funcionais](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Requisitos-Não-Funcionais)
 - 📄 [Analise de Serviço](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Analise-de-Serviço)
-
+- 📄[Fase de Design](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Design-De-Serviços)
+- 📄[Fase de Construção e Gerenciamento]()
 ### CC7540 - Gestão de Projetos de Software
 - 🖼️ [Modelo Canva](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Canva)
 - 🖌️ [Plano de Gestão de Configuração de Software GCS](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Plano-de-Gestão-de-Configuração-de-Software-GCS)
