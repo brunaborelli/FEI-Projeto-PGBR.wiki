@@ -1,7 +1,7 @@
 
-## 2. Definição de Serviços Candidatos
+## Definição de Serviços Candidatos
 
-### 2.1 Identificação de Operações Candidatas: Processo To Be
+### Identificação de Operações Candidatas: Processo To Be
 
 #### Processo Login/Cadastro
 - Solicitar Dados de Login
@@ -36,7 +36,7 @@
 - Exibir Projeto
 - Atualizar Projeto
 
-### 2.2 Identificação de Operações Candidatas: Casos de Uso
+### Identificação de Operações Candidatas: Casos de Uso
 
 #### Criar Projeto
 - **Fluxo Principal:**
@@ -123,7 +123,7 @@ Consolidação das operações dos processos To Be e casos de uso:
 - Enviar Mensagem de Sucesso
 - Exibir Mensagem de Erro
 
-### 2.4 Serviços Candidatos Identificados
+### Serviços Candidatos Identificados
 
 #### Serviços de Autenticação (Utilitário)
 - SolicitarDadosLogin()
@@ -169,11 +169,11 @@ Consolidação das operações dos processos To Be e casos de uso:
 - ExibirFuncionários()
 - RegistrarFuncionárioEquipe()
 
-### 2.5 Camada de Serviços
+### Camada de Serviços
 
 ![Fase de Analise](https://github.com/brunaborelli/FEI-Projeto-PGBR/blob/main/images/logo/FaseDeAnalise.png)
 
-### 2.6 Análise de Gaps
+### Análise de Gaps
 
 | Serviço Candidato           | Operação Candidata                  | Cenário de Reuso                                    |
 |-----------------------------|-------------------------------------|----------------------------------------------------|
